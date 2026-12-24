@@ -1,5 +1,7 @@
 # refund-desk
 
+[![tests](https://github.com/nickwilson1/refund-desk/actions/workflows/tests.yml/badge.svg)](https://github.com/nickwilson1/refund-desk/actions/workflows/tests.yml)
+
 An AI claims desk for flight disruption refunds, built on public US flight records, with the evals, failure cases and hardening notes that got it from prototype to something I would run.
 
 A passenger writes in about a cancelled or late flight. The desk reads the message, finds the flight in the records, applies a written policy and answers with what is owed, or hands the claim to a person.
