@@ -111,8 +111,9 @@ The setup. A first pass desk decides a claim. A second reviewer then sees the cl
 | Informed, Haiku 5.5, with the search tool and the first pass's working | 5, 6, 4 of 10 | 15 of 30 |
 | Self review, Haiku 5.5, the first pass's working and no search tool | 3, 3, 4 of 10 | 10 of 30 |
 | Blind, Sonnet 5.6, with the search tool | 8, 8, 8 of 10 | 24 of 30 |
+| Blind, GPT 6.3 Astra (other family), with the search tool | 10, 9, 9 of 10 | 28 of 30 |
 
-A fourth self review run over all 250 decisions caught 5 of the 10 and flagged 13 of 240 correct ones. The other family's run on these 10 did not complete and is not reported.
+A fourth self review run over all 250 decisions caught 5 of the 10 and flagged 13 of 240 correct ones.
 
 **What I take from it.**
 
@@ -120,6 +121,7 @@ A fourth self review run over all 250 decisions caught 5 of the 10 and flagged 1
 - A second look by the same model catches about half of what the first pass got wrong. A larger model caught 8 of 10 every time, at 11 times the cost a review.
 - Planted defects are much easier than real ones. Every reviewer caught at least 84 of 86 planted. The same Haiku reviewer caught half of the real ones. A reviewer measured only on planted defects will look far better than it is.
 - The other model family was not better on planted defects by any margin I can measure.
+- On the real defects the other family caught 28 of 30, against 24 for Sonnet and 15 for Haiku. This is 10 cases, so its lead over Sonnet is 1 or 2 claims a run.
 - The real defect Haiku kept missing was an unstated travel status that the first pass had assumed. Across the 3 such claims and 6 runs with the search tool it caught 2 of 18. It made the same assumption the first pass did. Sonnet caught 2 of the 3 in every run.
 - A Haiku review costs $2.05 per 1,000, about what the prototype itself costs and about 5 times the hardened desk. At a 4% first pass error rate, a reviewer that catches half and flags 2% of good decisions sends about 39 claims in 1,000 to a person, of which 20 are real. The 2% is my estimate from 0 to 2 wrong flags in 89 once the case file complaint is set aside.
 

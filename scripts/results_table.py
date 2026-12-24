@@ -105,7 +105,8 @@ def main() -> None:
     arms = (("blind-haiku", "Blind, Haiku 5.5 (the first pass model), with the search tool"),
             ("informed-haiku", "Informed, Haiku 5.5, with the search tool and the first pass's working"),
             ("self-haiku", "Self review, Haiku 5.5, the first pass's working and no search tool"),
-            ("blind-sonnet", "Blind, Sonnet 5.6, with the search tool"))
+            ("blind-sonnet", "Blind, Sonnet 5.6, with the search tool"),
+            ("blind-codex", "Blind, GPT 6.3 Astra (other family), with the search tool"))
     for key, label in arms:
         runs = [load(p) for p in sorted((R / "review").glob(f"natural-{key}-run*.jsonl"))]
         caught = [sum(r["verdict"] == "defect" for r in rows) for rows in runs]

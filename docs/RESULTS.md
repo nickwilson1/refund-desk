@@ -59,5 +59,6 @@ The prototype loop on Haiku 5.5 got 10 of 250 claims wrong. Each arm reviewed th
 | Informed, Haiku 5.5, with the search tool and the first pass's working | 5, 6, 4 of 10 | 15 of 30 |
 | Self review, Haiku 5.5, the first pass's working and no search tool | 3, 3, 4 of 10 | 10 of 30 |
 | Blind, Sonnet 5.6, with the search tool | 8, 8, 8 of 10 | 24 of 30 |
+| Blind, GPT 6.3 Astra (other family), with the search tool | 10, 9, 9 of 10 | 28 of 30 |
 
 A fourth self review run covered all 250 first pass decisions: it caught 5 of 10 wrong ones and flagged 13 of 240 (5.4%, 3 to 9) correct ones.
