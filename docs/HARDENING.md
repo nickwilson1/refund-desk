@@ -103,7 +103,7 @@ The setup. A first pass desk decides a claim. A second reviewer then sees the cl
 
 **Flags that did not hold up.** I read all 12. 9 of them are the same complaint, and the reviewers are right. My case file showed correct escalations with no flight attached where the policy had identified one. That is a defect in my test cases. Counting only flags that are wrong against the source, the three reviewers made 2, 1 and 0.
 
-**Real first pass defects.** The prototype got 10 of 250 claims wrong. Four kinds of reviewer each went over those 10, three runs each.
+**Real first pass defects.** The prototype got 10 of 250 claims wrong. Five kinds of reviewer each went over those 10, three runs each.
 
 | Reviewer | Caught, run by run | Total |
 |---|---|---|
